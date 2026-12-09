@@ -50,35 +50,160 @@
 		People often imagine this as a <em>line</em> — a <em>number line</em>.
 	</p>
 	<p>
-		But, what if we had a different type of numbers that weren't a <em>line</em>, but were instead a <em>circle</em>.
+		But, what if we had a different type of numbers that weren't a <em>line</em>, but were instead a <em>circle</em> — a <strong>number circle</strong>.
 		This is the basic idea of <strong>modular arithmetic</strong>.
 	</p>
-	<p>
-		An example of this that a lot of people have seen is an analog clock.
-		The classic type where the numbers go from 1 to 12.
-	</p>
-	<p>
-		What comes after <strong>1 o'clock</strong> is <strong>2 o'clock</strong>.
-		What comes after <strong>2 o'clock</strong> is <strong>3 o'clock</strong>.
-		Etc.
-		What comes after <strong>11 o'clock</strong> is <strong>12 o'clock</strong>.
-	</p>
-	<p>
-		But, what comes after <strong>12 o'clock</strong> is <strong>1 o'clock</strong> (not <em>13 o'clock</em>).
-		You go back to the beginning.
-	</p>
-	<p>
-		So, if it is <strong>10 o'clock</strong> now, then in <strong>5 hours</strong> it will be <strong>3 o'clock</strong>.
-		Not 15 o'clock. <mark>3 o'clock.</mark>
-	</p>
-	<p>
-		I.e., You computed 10 + 5 and got 3.
-		That is <strong>modular arithmetic</strong>.
-	</p>
-	<p>
-		<strong>Modular Arithmetic</strong> is basically <em>clock math</em>.
-		Although, the <em>clock</em> could have more-than or less-than 12 numbers.
-	</p>
+	<section>
+		<h1>Example: Clocks</h1>
+		<p>
+			An example of this that a lot of people have seen is an analog clock.
+			The classic type where the numbers go from 1 to 12.
+		</p>
+		<p>
+			What comes after <strong>1 o'clock</strong> is <strong>2 o'clock</strong>.
+			What comes after <strong>2 o'clock</strong> is <strong>3 o'clock</strong>.
+			Etc.
+			What comes after <strong>11 o'clock</strong> is <strong>12 o'clock</strong>.
+		</p>
+		<p>
+			But, what comes after <strong>12 o'clock</strong> is <strong>1 o'clock</strong> (not <em>13 o'clock</em>).
+			You go back to the beginning.
+		</p>
+		<p>
+			So, if it is <strong>10 o'clock</strong> now, then in <strong>5 hours</strong> it will be <strong>3 o'clock</strong>.
+			Not 15 o'clock. <mark>3 o'clock.</mark>
+		</p>
+		<p>
+			I.e., You computed 10 + 5 and got 3.
+			That is <strong>modular arithmetic</strong>.
+		</p>
+		<p>
+			<strong>Modular Arithmetic</strong> is basically <em>clock math</em>.
+			Although, the <em>clock</em> could have more-than or less-than 12 numbers.
+		</p>
+	</section>
+	<section>
+		<h1>Example: Days of the Week</h1>
+		<p>
+			Another example of this that a lot of people are the days of the week:
+			Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday.
+		</p>
+		<p>
+			Where you could think of a clock as a <strong>number circle</strong> with 12 numbers, the days of the week can be thought of as a <strong>number circle</strong> with 7 numbers — because there are 7 days of the week.
+		</p>
+	</section>
+	<section>
+		<h1>Surprisingly Useful</h1>
+		<p>
+			The idea of <strong>modular arithmetic</strong> is simple — a <strong>number circle</strong> (rather than a <em>number line</em>).
+			But, <strong>modular arithmetic</strong> is <em>surprisingly useful</em>!
+			<abbr title="modular arithmetic">It</abbr> is a basis for:
+		</p>
+		<ul>
+			<li>computer science</li>
+			<li>cryptography</li>
+			<li>error correction codes</li>
+			<li>error detection codes</li>
+			<li>signal processing</li>
+			<li><em>and more</em>.</li>
+		</ul>
+		<p>
+			For example, the last digit of the number printed on a credit card is based on <strong>modular arithmetic</strong>.
+			The way a computer adds 2 numbers is based on <strong>modular arithmetic</strong>.
+			Secret messages staying secret is based on <strong>modular arithmetic</strong>.
+		</p>
+	</section>
+	<section>
+		<h1>Number Circles (Not Number Line)</h1>
+		<p>
+			So, <strong>modular arithmetic</strong> is a <strong>number circle</strong> — not a <em>number line</em>.
+		</p>
+		<p>
+			But, where there is only one <em>number line</em>, there are multiple <strong>number lines</strong>.
+			Each with a different number of numbers.
+		</p>
+		<p>
+			For example, there is a <strong>number circle</strong> with 12 numbers on it — such as a clock.
+			There is a <strong>number circle</strong> with 7 numbers on it — such as the days of the week.
+		</p>
+		<p>
+			But there is also a <strong>number circle</strong> with 4 numbers on it.
+			And, another <strong>number circle</strong> with 50 number on it.
+			Another one with 256 numbers on it.
+			Another with 383,838,383 numbers on it.
+			Etc.
+		</p>
+	</section>
+	<section>
+		<h1>Modulus</h1>
+		<p>
+			We have a special name for the number of numbers in a <strong>number circle</strong> — the <strong>modulus</strong>.
+		</p>
+		<p>
+			If a <strong>number circle</strong> has 4 numbers, then its <strong>modulus</strong> is 4.
+		</p>
+		<p>
+			If a <strong>number circle</strong> has 7 numbers, then its <strong>modulus</strong> is 7.
+		</p>
+		<p>
+			If a <strong>number circle</strong> has 12 numbers, then its <strong>modulus</strong> is 12.
+		</p>
+		<p>
+			If a <strong>number circle</strong> has 383,838,383 numbers, then its <strong>modulus</strong> is 383,838,383.
+		</p>
+		<p>
+			<strong>Modulus</strong> is just a special name we call this.
+			(<strong>Modulus</strong> also sounds simialar to <strong>modular</strong> in <strong>modular arithmetic</strong>.)
+		</p>
+		<p>
+			The <strong>modulus</strong> of the days of the week is 7.
+		</p>
+		<p>
+			The <strong>modulus</strong> of a clock is 12.
+		</p>
+	</section>
+	<section>
+		<h1>Wrapping Around</h1>
+		<p>
+			Let's look a little closer at the <em>wrapping around</em> part of <strong>modular arithmetic</strong>
+		</p>
+		<p>
+			There isn't just one <strong>number circle</strong>, there are many different <strong>number circle</strong> each with a different number of numbers.
+			(We call the number of numbers of a <strong>number circle</strong> the <strong>modulus</strong>.)
+		</p>
+		<p>
+			Wrapping works differently depending on the <strong>modulus</strong> — depending on the number of numbers on the <strong>number circle</strong>.
+		</p>
+		<p>
+			A clock has a <em>modulus</em> of <strong>12</strong>.
+			A week has a <em>modulus</em> of <strong>7</strong>.
+			A minute has a modulus of <strong>60</strong>.
+		</p>
+		<p>
+			Ordinary counting goes on forever:
+		</p>
+		<figure>
+			<pre>
+0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, …
+			</pre>
+		</figure>
+		<p>
+			Counting with a <em>modulus</em> of <strong>5</strong> goes around in a circle:
+		</p>
+		<figure>
+			<pre>
+0, 1, 2, 3, 4, 0, 1, 2, 3, 4, 0, 1, 2, 3, 4, …
+            ^           ^           ^
+            back to the start
+			</pre>
+		</figure>
+		<p>
+			Look how it repeats.
+		</p>
+		<p>
+			This (repeating) affects addition, subtraction, multiplication, division, and a whole lot more.
+		</p>
+	</section>
 	<footer>
 		<include src="author.html"></include>
 		<include src="license.html"></include>
