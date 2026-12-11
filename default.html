@@ -265,6 +265,32 @@
 		</section>
 		<section>
 			<h1>2. The Buckets</h1>
+			<p>
+				Every whole number — positive, negative, or zero — falls into exactly one bucket.
+				A modulus of 3 makes 3 buckets:
+			</p>
+			<figure>
+				<pre>
+  ┌───────────────┬───────────────┬───────────────┐
+  │       0       │       1       │       2       │
+  ├───────────────┼───────────────┼───────────────┤
+  │   …  −9  −6   │   …  −8  −5   │   …  −7  −4   │
+  │      −3   0   │      −2   1   │      −1   2   │
+  │       3   6   │       4   7   │       5   8   │
+  │       9  12   │      10  13   │      11  14   │
+  │       ⋮       │       ⋮       │       ⋮       │
+  └───────────────┴───────────────┴───────────────┘
+				</pre>
+			</figure>
+			<p>
+				This picture is the one to reach for when you want to say that two numbers are <em>interchangeable</em>.
+				Inside a bucket, nothing can tell the numbers apart.
+				As far as modulus 3 is concerned, 4 and 7 and 10 and −2 are the same number.
+			</p>
+			<p>
+				Mathematicians call each bucket a <strong>residue class</strong>, and the numbers inside it <strong>residues</strong>.
+				Those are just names for <q>bucket</q> and <q>thing in the bucket</q>.
+			</p>
 		</section>
 		<section>
 			<h1>3. The Rolled-Up Number Line</h1>
