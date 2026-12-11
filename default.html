@@ -250,24 +250,83 @@
 				</figcaption>
 			</figure>
 			<p>
-				Notice that the <strong>12</strong> became a <strong>0</strong>.
+				<mark>Notice that the <strong>12</strong> became a <strong>0</strong>.</mark>
+				There are reasons for this.
 			</p>
 			<p>
-				A 12-hour clock is one of the only places in everyday life where we write <q>12</q> where we mean <q>none yet</q> —
+				A 12-hour clock is one of the few places in everyday life where we write <q>12</q> where we mean <q>none yet</q> —
 				midnight is written <code>12:00</code>, not <code>0:00</code>.
 				24-hour time does not do this.
 				Midnight in 24-hour time is <code>00:00</code>.
 			</p>
 			<p>
-				<mark>So 24-hour time is the more mathematical of the two.</mark>
+				<mark>So, 24-hour time is the more mathematical of the two.</mark>
 				In modular arithmetic the wrap point is always written <strong>0</strong>, because that is where the counting starts over.
 			</p>
 		</section>
 		<section>
 			<h1>2. The Buckets</h1>
 			<p>
+				Another way of imagining <strong>modular arithmetic</strong> is as a series of buckets.
+			</p>
+			<p>
+				(In fact, when you try to formally define <strong>modular arithmetic</strong> you often end up with something more similar to <em>buckets</em>.)
+			</p>
+			<p>
+				The modulus tells you how many buckets there are.
+			</p>
+			<p>
+				If the modulus is 1,234, then there are 1,234 buckets.
+				If the modulus is 50, then there are 50 buckets.
+				If the modulus is 3, then there are 5 buckets.
+				Etc.
+			</p>
+			<figure>
+				<pre>
+  ┌───────────────┬───────────────┬───────────────┬───────────────┬───┐───────────┐
+  │    bucket 0   │    bucket 1   │    bucket 2   │    bucket 3   │    bucket 4   │
+  ├───────────────┼───────────────┼───────────────┼───────────────┼───────────────┤
+  │               │               │               │               │               │
+  │               │               │               │               │               │
+  │               │               │               │               │               │
+  │               │               │               │               │               │
+  │               │               │               │               │               │
+  └───────────────┴───────────────┴───────────────┴───────────────┴───────────────┘
+
+				</pre>
+				<figcaption>
+					<p>
+						A diagram of 5 buckets numbered 0 through 4.
+					</p>
+				</figcaption>
+			</figure>
+			<p>
+				If the modulus is 3, then there are 3 buckets.
+			</p>
+			<figure>
+				<pre>
+  ┌───────────────┬───────────────┬───────────────┐
+  │    bucket 0   │    bucket 1   │    bucket 2   │
+  ├───────────────┼───────────────┼───────────────┤
+  │               │               │               │
+  │               │               │               │
+  │               │               │               │
+  │               │               │               │
+  │               │               │               │
+  └───────────────┴───────────────┴───────────────┘
+
+				</pre>
+				<figcaption>
+					<p>
+						A diagram of 5 buckets numbered 0 through 2.
+					</p>
+				</figcaption>
+			</figure>
+			<p>
+				Etc.
+			</p>
+			<p>
 				Every whole number — positive, negative, or zero — falls into exactly one bucket.
-				A modulus of 3 makes 3 buckets:
 			</p>
 			<figure>
 				<pre>
